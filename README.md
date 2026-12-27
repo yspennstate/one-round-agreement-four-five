@@ -1,5 +1,7 @@
 # Optimal one-round agreement through stochastic channels for four and five processes
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24708011](https://doi.org/10.5281/zenodo.24708011) (all versions).
 
 Code, data and check outputs for the paper of the same title (`paper/main.tex`, `paper/main.pdf`).
